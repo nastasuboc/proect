@@ -1,0 +1,31 @@
+<RCC>
+    <qresource>
+        <file>qtquickcontrols2.conf</file>
+        <file>Warships_v0.qmlproject</file>
+        <file>Warships_v0/Constants.qml</file>
+        <file>Warships_v0/EventListModel.qml</file>
+        <file>Warships_v0/EventListSimulator.qml</file>
+        <file>Warships_v0/qmldir</file>
+        <file>Warships_v0Content/App.qml</file>
+        <file>Warships_v0Content/ConnectionRequestPopup.qml</file>
+        <file>Warships_v0Content/GameScreen.qml</file>
+        <file>Warships_v0Content/images/ButtonBG.png</file>
+        <file>Warships_v0Content/images/ButtonBG_hover.png</file>
+        <file>Warships_v0Content/images/ButtonBG_not_pressed.png</file>
+        <file>Warships_v0Content/images/ButtonBG_pressed.png</file>
+        <file>Warships_v0Content/images/DockTable.png</file>
+        <file>Warships_v0Content/images/Logo_BG.png</file>
+        <file>Warships_v0Content/images/MainMenu.png</file>
+        <file>Warships_v0Content/images/MenuAnimated.mp4</file>
+        <file>Warships_v0Content/images/Sea.jpg</file>
+        <file>Warships_v0Content/images/SeaAnimated.mp4</file>
+        <file>Warships_v0Content/images/ships/ship1.png</file>
+        <file>Warships_v0Content/images/ships/ship2.png</file>
+        <file>Warships_v0Content/images/ships/ship3.png</file>
+        <file>Warships_v0Content/images/ships/ship4.png</file>
+        <file>Warships_v0Content/NetworkPopup.qml</file>
+        <file>Warships_v0Content/PlacementScreen.qml</file>
+        <file>Warships_v0Content/ShipItem.qml</file>
+        <file>Warships_v0Content/StartMenu.qml</file>
+    </qresource>
+</RCC>
